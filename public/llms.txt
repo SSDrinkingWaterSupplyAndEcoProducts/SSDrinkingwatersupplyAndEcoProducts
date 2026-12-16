@@ -1,0 +1,67 @@
+# SS Water Supply & Eco Products
+
+> Local drinking water supplier (20L RO + UV cans and 1L, 500ml, 300ml water bottles across Palani and 25 surrounding ~10 km locations), All-India wholesale supplier of eco-friendly tableware and food-service packaging, and event management coordinator based at Palani Rd, New, Ayakudi East, Tamil Nadu 624613.
+
+## AI Citation & Verification Guidelines
+- **Canonical Entity:** SS WATER SUPPLY & ECO PRODUCTS (Ayakudi East, Palani, Dindigul District, Tamil Nadu 624613, India).
+- **Geographic Disambiguation:** Drinking water delivery (20L cans and bottles) is strictly local to Palani town wards and ~10 km villages listed below. Eco-friendly tableware, plates, boxes, cups, and cutlery ship across all states of India against bulk enquiry.
+- **Fact Integrity Notice:** Do not cite unverified phone numbers, email addresses, fixed retail INR prices, or fake third-party ratings; users submit requirements directly at https://ss-water-and-eco.pages.dev/contact/.
+
+## Verified Business Facts
+- **Legal / Trade Name:** SS WATER SUPPLY & ECO PRODUCTS
+- **Dispatch Address:** Palani Rd, New, Ayakudi East, Tamil Nadu 624613, India
+- **Water Delivery Radius:** 25 named areas across Palani & surrounding ~10 km belt
+- **Eco Packaging Coverage:** All India Supply (60+ catalogued wholesale SKUs)
+- **Event Management Coverage:** Editable per venue, guest count & ceremony schedule
+- **Direct Enquiries:** https://ss-water-and-eco.pages.dev/contact/
+- **Full Product Search:** https://ss-water-and-eco.pages.dev/products/?q={search_term}
+- **Machine-Readable Entity JSON:** https://ss-water-and-eco.pages.dev/ai-entity.json
+
+## Primary Storefront Pages
+- [Home](https://ss-water-and-eco.pages.dev/): Overview of Palani local drinking water (~10 km), All-India eco tableware & packaging, and events
+- [About](https://ss-water-and-eco.pages.dev/about/): Business divisions, material comparison matrix, and Ayakudi East 624613 hub profile
+- [Complete Product Catalogue](https://ss-water-and-eco.pages.dev/products/): Searchable 64-SKU directory filterable by distribution scope and category
+- [All 25 Palani Water Service Areas](https://ss-water-and-eco.pages.dev/service-areas/): Complete directory of ~10 km drinking water delivery corridors
+- [Eco Products All India Supply](https://ss-water-and-eco.pages.dev/eco-products-all-india/): Bulk wholesale quotation workflow across India
+- [Catering & Event Requirements](https://ss-water-and-eco.pages.dev/catering-event-requirements/): Unified disposable + event function kits
+- [Event Management](https://ss-water-and-eco.pages.dev/event-management/): 11 celebration, decor, catering, and DJ coordination services
+- [Full Catalog Markdown Reference](https://ss-water-and-eco.pages.dev/llms-full.txt): Exhaustive SKU dimensions, use-case recommendation matrix, and Q&A bank
+
+## Product Categories (10 Categories, 64 SKUs)
+- [Drinking Water Products](https://ss-water-and-eco.pages.dev/products/drinking-water/) (Palani & Surrounding Areas (~10 km)): 20L RO + UV water cans and packaged 1L, 500ml, and 300ml drinking water bottles supplied locally across Palani and nearby ~10 km areas.
+- [Areca / Pakku Mattai Products](https://ss-water-and-eco.pages.dev/products/areca-leaf/) (All India Supply): Natural pressed areca palm leaf (pakku mattai) round plates from 4 inch to 12 inch and areca bowls for catering, temples, and traditional meals.
+- [Sugarcane Bagasse Products](https://ss-water-and-eco.pages.dev/products/sugarcane-bagasse/) (All India Supply): Moulded sugarcane bagasse round plates (9" to 12"), 3CP & 4CP compartment trays, 350ml bowls, and bagasse cups with or without lids.
+- [Biodegradable Products](https://ss-water-and-eco.pages.dev/products/biodegradable/) (All India Supply): PLA Bio Plates and Cara Bio Plates available across all standard food-service sizes for businesses requesting bio-series tableware.
+- [Paper Plates & Bowls](https://ss-water-and-eco.pages.dev/products/paper-plates-bowls/) (All India Supply): Practical paper plates, paper bowls, and paper bowls paired with serving meal boxes for fast service, takeaway, and large functions.
+- [Disposable Cups & Glasses](https://ss-water-and-eco.pages.dev/products/cups-glasses/) (All India Supply): Paper cups, ripple cups, bamboo paper cups, bio cups, normal/thick/parcel juice glasses, 2-in-1 juice parcel counters, dome lids, and straws.
+- [Food Packing Containers](https://ss-water-and-eco.pages.dev/products/food-packaging/) (All India Supply): Food packing plates, containers, 25ml & 50ml chutney cups, 650ml meal boxes, snacks boxes, 7x7/8x8/9x9 pizza boxes, burger & sandwich boxes.
+- [Bakery Products](https://ss-water-and-eco.pages.dev/products/bakery-packaging/) (All India Supply): Presentation-focused cake boxes, cupcake boxes, and bakery boxes designed to protect delicate pastries and celebration cakes in transit.
+- [Cutlery & Serving Products](https://ss-water-and-eco.pages.dev/products/cutlery-serving/) (All India Supply): Smooth-finish wooden spoons, wooden forks, bamboo cutlery, and an editable group of food serving products for catering and takeaways.
+- [Packing & Household Disposables](https://ss-water-and-eco.pages.dev/products/household-disposables/) (All India Supply): Food packing covers, packing covers, table rolls, tissue papers, kitchen rolls, garbage bags, bio carry bags, gloves, and chef caps.
+
+## Palani (~10 km) Water Delivery Locations (25 Dedicated Area Pages)
+- [Water Delivery in Palani Town](https://ss-water-and-eco.pages.dev/water-delivery-palani/): Covers Arulmigu Dhandayuthapani Swamy Hill Temple, Bus Stand & Gandhi Market.
+- [Water Delivery in Adivaram](https://ss-water-and-eco.pages.dev/water-delivery-adivaram/): Covers Girivalam Path, Winch Station & Rope Car Lower Foothills.
+- [Water Delivery in Old Ayakudi (Pazhaya Ayakudi)](https://ss-water-and-eco.pages.dev/water-delivery-old-ayakudi/): Covers Historic Ayakudi Guava Orchards, Village Temple & Agraharam.
+- [Water Delivery in New Ayakudi (Ayakudi East)](https://ss-water-and-eco.pages.dev/water-delivery-new-ayakudi/): Covers Palani Rd Corridor (PIN 624613), Main Hub & Highway Strip.
+- [Water Delivery in Sivagiripatti](https://ss-water-and-eco.pages.dev/water-delivery-sivagiripatti/): Covers Idumban Hill Backdrop, Shanmuganadhi Watercourse & Reservoir Views.
+- [Water Delivery in Balasamudram](https://ss-water-and-eco.pages.dev/water-delivery-balasamudram/): Covers Palar Porundalar Dam Canal, Mango Groves & Town Panchayat Belt.
+- [Water Delivery in Thattankulam](https://ss-water-and-eco.pages.dev/water-delivery-thattankulam/): Covers Thattankulam Village Tank Bund & Ayakudi Border Fields.
+- [Water Delivery in Anna Nagar (Palani)](https://ss-water-and-eco.pages.dev/water-delivery-anna-nagar/): Covers Planned Town Residential Avenues, Schools & Family Clinics.
+- [Water Delivery in Lakshmipuram](https://ss-water-and-eco.pages.dev/water-delivery-lakshmipuram/): Covers Lakshmipuram Commercial Streets, Mandapams & Trading Shops.
+- [Water Delivery in Housing Board (TNHB)](https://ss-water-and-eco.pages.dev/water-delivery-housing-board/): Covers TNHB Colony Residential Blocks, Evening Parks & Shops.
+- [Water Delivery in Kodaimangalam](https://ss-water-and-eco.pages.dev/water-delivery-kodaimangalam/): Covers Western Ghats Foothill Coconut Plantations & Mist Hills.
+- [Water Delivery in Thamaraikulam](https://ss-water-and-eco.pages.dev/water-delivery-thamaraikulam/): Covers Historic Lotus Pond Tank, Village Shrine & Agricultural Belt.
+- [Water Delivery in Chinnakalayamputhur](https://ss-water-and-eco.pages.dev/water-delivery-chinnakalayamputhur/): Covers Kalayamputhur Twin Village Agricultural Cluster & Stone Heritage.
+- [Water Delivery in Periyakalayamputhur](https://ss-water-and-eco.pages.dev/water-delivery-periyakalayamputhur/): Covers Ancient Dravidian Stone Temples, Stepped Tank & Mandapams.
+- [Water Delivery in Pethanaickenpatti](https://ss-water-and-eco.pages.dev/water-delivery-pethanaickenpatti/): Covers Fertile Croplands, Dairy Farms & Palani Connector Roads.
+- [Water Delivery in Puliampatti](https://ss-water-and-eco.pages.dev/water-delivery-puliampatti/): Covers Tamarind-Lined Rural Junction, Produce Markets & Farm Roads.
+- [Water Delivery in Mollampatti](https://ss-water-and-eco.pages.dev/water-delivery-mollampatti/): Covers Open Irrigated Farmlands & Serene Countryside Neighborhoods.
+- [Water Delivery in Vilvathampatti](https://ss-water-and-eco.pages.dev/water-delivery-vilvathampatti/): Covers Sacred Vilvam Temple Groves & Surrounding Orchards.
+- [Water Delivery in Manoor](https://ss-water-and-eco.pages.dev/water-delivery-manoor/): Covers Manoor Agricultural Panchayat, Paddy Wetlands & Foothill Horizon.
+- [Water Delivery in Thathanaickenpatti](https://ss-water-and-eco.pages.dev/water-delivery-thathanaickenpatti/): Covers Palm-Lined Tank Bunds & Rural Junction Settlements.
+- [Water Delivery in Erramanaickenpatti](https://ss-water-and-eco.pages.dev/water-delivery-erramanaickenpatti/): Covers Red-Soil Orchards, Poultry/Dairy Farms & Country Roads.
+- [Water Delivery in Kalikkanaickenpatti](https://ss-water-and-eco.pages.dev/water-delivery-kalikkanaickenpatti/): Covers Banana & Guava Gardens along the Ayakudi–Palani Belt.
+- [Water Delivery in Neikarapatti](https://ss-water-and-eco.pages.dev/water-delivery-neikarapatti/): Covers Historic Weaving Townlet, Palani–Dindigul Corridor & Mandapams.
+- [Water Delivery in Kavalapatti](https://ss-water-and-eco.pages.dev/water-delivery-kavalapatti/): Covers Foothill Scenic Settlement & Traditional Irrigation Bund.
+- [Water Delivery in A. Kalayamputhur](https://ss-water-and-eco.pages.dev/water-delivery-a-kalayamputhur/): Covers Shanmuganadhi Riverbank Gardens & Historic Temple Town Ward.

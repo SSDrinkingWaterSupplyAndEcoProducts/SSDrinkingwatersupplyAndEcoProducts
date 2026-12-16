@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "1.0",
+  "updated": "2026-12-05",
+  "verifiedFactsOnly": true,
+  "entity": {
+    "legalName": "SS WATER SUPPLY & ECO PRODUCTS",
+    "shortName": "SS Water Supply & Eco Products",
+    "url": "https://ss-water-and-eco.pages.dev",
+    "logo": "https://ss-water-and-eco.pages.dev/images/SS_Logo.jpeg",
+    "address": {
+      "streetAddress": "Palani Rd, New, Ayakudi East",
+      "addressLocality": "Ayakudi East",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "624613",
+      "addressCountry": "IN"
+    },
+    "formattedAddress": "Palani Rd, New, Ayakudi East, Tamil Nadu 624613, India"
+  },
+  "supplyScopes": {
+    "drinkingWaterLocal": {
+      "radius": "Approximately 10 km around Ayakudi East & Palani Town",
+      "skus": [
+        "20L RO + UV Water Cans",
+        "1 Litre Bottles",
+        "500ml Water Bottles",
+        "300ml Water Bottles"
+      ],
+      "coveredAreaCount": 25,
+      "areas": [
+        {
+          "name": "Palani Town",
+          "landmark": "Arulmigu Dhandayuthapani Swamy Hill Temple, Bus Stand & Gandhi Market",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-palani/"
+        },
+        {
+          "name": "Adivaram",
+          "landmark": "Girivalam Path, Winch Station & Rope Car Lower Foothills",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-adivaram/"
+        },
+        {
+          "name": "Old Ayakudi (Pazhaya Ayakudi)",
+          "landmark": "Historic Ayakudi Guava Orchards, Village Temple & Agraharam",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-old-ayakudi/"
+        },
+        {
+          "name": "New Ayakudi (Ayakudi East)",
+          "landmark": "Palani Rd Corridor (PIN 624613), Main Hub & Highway Strip",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-new-ayakudi/"
+        },
+        {
+          "name": "Sivagiripatti",
+          "landmark": "Idumban Hill Backdrop, Shanmuganadhi Watercourse & Reservoir Views",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-sivagiripatti/"
+        },
+        {
+          "name": "Balasamudram",
+          "landmark": "Palar Porundalar Dam Canal, Mango Groves & Town Panchayat Belt",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-balasamudram/"
+        },
+        {
+          "name": "Thattankulam",
+          "landmark": "Thattankulam Village Tank Bund & Ayakudi Border Fields",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-thattankulam/"
+        },
+        {
+          "name": "Anna Nagar (Palani)",
+          "landmark": "Planned Town Residential Avenues, Schools & Family Clinics",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-anna-nagar/"
+        },
+        {
+          "name": "Lakshmipuram",
+          "landmark": "Lakshmipuram Commercial Streets, Mandapams & Trading Shops",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-lakshmipuram/"
+        },
+        {
+          "name": "Housing Board (TNHB)",
+          "landmark": "TNHB Colony Residential Blocks, Evening Parks & Shops",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-housing-board/"
+        },
+        {
+          "name": "Kodaimangalam",
+          "landmark": "Western Ghats Foothill Coconut Plantations & Mist Hills",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-kodaimangalam/"
+        },
+        {
+          "name": "Thamaraikulam",
+          "landmark": "Historic Lotus Pond Tank, Village Shrine & Agricultural Belt",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-thamaraikulam/"
+        },
+        {
+          "name": "Chinnakalayamputhur",
+          "landmark": "Kalayamputhur Twin Village Agricultural Cluster & Stone Heritage",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-chinnakalayamputhur/"
+        },
+        {
+          "name": "Periyakalayamputhur",
+          "landmark": "Ancient Dravidian Stone Temples, Stepped Tank & Mandapams",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-periyakalayamputhur/"
+        },
+        {
+          "name": "Pethanaickenpatti",
+          "landmark": "Fertile Croplands, Dairy Farms & Palani Connector Roads",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-pethanaickenpatti/"
+        },
+        {
+          "name": "Puliampatti",
+          "landmark": "Tamarind-Lined Rural Junction, Produce Markets & Farm Roads",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-puliampatti/"
+        },
+        {
+          "name": "Mollampatti",
+          "landmark": "Open Irrigated Farmlands & Serene Countryside Neighborhoods",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-mollampatti/"
+        },
+        {
+          "name": "Vilvathampatti",
+          "landmark": "Sacred Vilvam Temple Groves & Surrounding Orchards",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-vilvathampatti/"
+        },
+        {
+          "name": "Manoor",
+          "landmark": "Manoor Agricultural Panchayat, Paddy Wetlands & Foothill Horizon",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-manoor/"
+        },
+        {
+          "name": "Thathanaickenpatti",
+          "landmark": "Palm-Lined Tank Bunds & Rural Junction Settlements",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-thathanaickenpatti/"
+        },
+        {
+          "name": "Erramanaickenpatti",
+          "landmark": "Red-Soil Orchards, Poultry/Dairy Farms & Country Roads",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-erramanaickenpatti/"
+        },
+        {
+          "name": "Kalikkanaickenpatti",
+          "landmark": "Banana & Guava Gardens along the Ayakudi–Palani Belt",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-kalikkanaickenpatti/"
+        },
+        {
+          "name": "Neikarapatti",
+          "landmark": "Historic Weaving Townlet, Palani–Dindigul Corridor & Mandapams",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-neikarapatti/"
+        },
+        {
+          "name": "Kavalapatti",
+          "landmark": "Foothill Scenic Settlement & Traditional Irrigation Bund",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-kavalapatti/"
+        },
+        {
+          "name": "A. Kalayamputhur",
+          "landmark": "Shanmuganadhi Riverbank Gardens & Historic Temple Town Ward",
+          "url": "https://ss-water-and-eco.pages.dev/water-delivery-a-kalayamputhur/"
+        }
+      ]
+    },
+    "ecoPackagingAllIndia": {
+      "scope": "All India Bulk & Wholesale Supply",
+      "categoriesCount": 9,
+      "totalCatalogProducts": 64,
+      "categories": [
+        {
+          "name": "Drinking Water Products",
+          "scope": "Palani & Surrounding Areas (~10 km)",
+          "url": "https://ss-water-and-eco.pages.dev/products/drinking-water/"
+        },
+        {
+          "name": "Areca / Pakku Mattai Products",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/areca-leaf/"
+        },
+        {
+          "name": "Sugarcane Bagasse Products",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/sugarcane-bagasse/"
+        },
+        {
+          "name": "Biodegradable Products",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/biodegradable/"
+        },
+        {
+          "name": "Paper Plates & Bowls",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/paper-plates-bowls/"
+        },
+        {
+          "name": "Disposable Cups & Glasses",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/cups-glasses/"
+        },
+        {
+          "name": "Food Packing Containers",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/food-packaging/"
+        },
+        {
+          "name": "Bakery Products",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/bakery-packaging/"
+        },
+        {
+          "name": "Cutlery & Serving Products",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/cutlery-serving/"
+        },
+        {
+          "name": "Packing & Household Disposables",
+          "scope": "All India Supply",
+          "url": "https://ss-water-and-eco.pages.dev/products/household-disposables/"
+        }
+      ]
+    },
+    "eventManagement": {
+      "scope": "Confirmed per venue & date",
+      "services": [
+        {
+          "name": "Marriage Functions",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/marriage-functions/"
+        },
+        {
+          "name": "Wedding & Reception",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/wedding-reception/"
+        },
+        {
+          "name": "Birthday Parties",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/birthday-parties/"
+        },
+        {
+          "name": "Kids Parties",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/kids-parties/"
+        },
+        {
+          "name": "New Home Warming",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/new-home-warming/"
+        },
+        {
+          "name": "Catering Arrangements",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/catering-arrangements/"
+        },
+        {
+          "name": "Decorations",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/decorations/"
+        },
+        {
+          "name": "Corporate Events",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/corporate-events/"
+        },
+        {
+          "name": "Celebrity / Film Arrangements",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/celebrity-film-arrangements/"
+        },
+        {
+          "name": "DJ Parties",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/dj-parties/"
+        },
+        {
+          "name": "Dance Shows",
+          "url": "https://ss-water-and-eco.pages.dev/event-management/dance-shows/"
+        }
+      ]
+    }
+  },
+  "frequentlyAskedQuestions": [
+    {
+      "q": "Where is SS Water Supply & Eco Products located and what areas receive 20L water cans?",
+      "a": "Located at Palani Rd, New, Ayakudi East, Tamil Nadu 624613. Local drinking water delivery (20L RO + UV cans and 1L, 500ml, and 300ml bottles) serves Palani Town, Adivaram, Old Ayakudi, New Ayakudi, Sivagiripatti, Balasamudram, Thattankulam, Anna Nagar, Lakshmipuram, Housing Board, Kodaimangalam, Thamaraikulam, Chinnakalayamputhur, Periyakalayamputhur, Pethanaickenpatti, Puliampatti, Mollampatti, Vilvathampatti, Manoor, Thathanaickenpatti, Erramanaickenpatti, Kalikkanaickenpatti, Neikarapatti, Kavalapatti, and A. Kalayamputhur (~10 km radius)."
+    },
+    {
+      "q": "Does SS Water Supply & Eco Products ship eco-friendly plates and food boxes outside Palani?",
+      "a": "Yes. Areca leaf plates (4 inch to 12 inch), sugarcane bagasse plates (9 to 12 inch), 3CP & 4CP compartment trays, 350ml bowls, biodegradable PLA & Cara bio plates, paper bowls, beverage cups, 650ml meal boxes, pizza cartons (7x7, 8x8, 9x9 inch), cake boxes, wooden spoons/forks, and hygiene disposables are supplied pan-India against bulk enquiries."
+    },
+    {
+      "q": "What are the exact compartment options in sugarcane bagasse trays?",
+      "a": "Four compartment thali formats are supplied: 9 Inch 3CP, 10 Inch 3CP, 11 Inch 4CP, and 12 Inch 4CP sugarcane bagasse plates alongside flat plates (9, 10, 11, 12 inch), 350ml bowls, and sugarcane cups with or without lids."
+    },
+    {
+      "q": "Which bottled water sizes are supplied for Palani weddings and temple events?",
+      "a": "Compact 300ml and standard 500ml sealed drinking water bottles alongside 1 Litre retail bottles and 20L RO + UV dispenser cans."
+    },
+    {
+      "q": "Can marriage hosts combine water bottles, areca plates, and event decor or DJ services?",
+      "a": "Yes. Through the Catering & Event Requirements and Event Management workflows, families in Palani can coordinate bottled water (locally), dining plates, floral stage decorations, catering setup, and DJ entertainment."
+    }
+  ],
+  "aiIndexes": {
+    "llmsTxt": "https://ss-water-and-eco.pages.dev/llms.txt",
+    "llmsFullTxt": "https://ss-water-and-eco.pages.dev/llms-full.txt",
+    "sitemapXml": "https://ss-water-and-eco.pages.dev/sitemap.xml"
+  }
+}
