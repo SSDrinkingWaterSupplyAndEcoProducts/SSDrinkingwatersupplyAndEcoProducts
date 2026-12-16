@@ -27,7 +27,7 @@ function upsertLink(rel, href) {
 export default function SeoHead({
   title,
   description,
-  keywords = 'SS Water Supply & Eco Products, Palani drinking water supply, 20L RO UV water cans Palani, bottled water Ayakudi East, eco friendly tableware All India, areca leaf plates wholesale, sugarcane bagasse plates, biodegradable food packaging, catering disposables, event management Palani',
+  keywords = 'SS Water Supply & Eco Products, ro water can near me, palani water supply, ro can near me, ro water cane near me, water can supplier in palani, 20 litre water can delivery palani, drinking water supplier palani, 20l water jar near me, water supply for hotels palani, water bottle supplier palani, bulk drinking water supplier palani, water delivery for marriage function, drinking water wholesale palani, 20L RO UV water cans Palani, bottled water Ayakudi East, eco friendly tableware All India, areca leaf plates wholesale, sugarcane bagasse plates, biodegradable food packaging, catering disposables, event management Palani',
   canonicalPath = '/',
   ogImage = '/images/areas/palani-hills-hero.jpg',
   schemaData = null,

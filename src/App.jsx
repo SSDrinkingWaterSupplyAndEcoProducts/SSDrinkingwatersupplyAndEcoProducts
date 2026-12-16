@@ -18,6 +18,7 @@ import GalleryPage from './pages/GalleryPage';
 import ContactPage from './pages/ContactPage';
 import NotFoundPage from './pages/NotFoundPage';
 import { PrivacyPolicyPage, TermsConditionsPage } from './pages/LegalPages';
+import MarketingDashboardPage from './pages/MarketingDashboardPage';
 
 export default function App() {
   return (
@@ -73,6 +74,8 @@ export default function App() {
             <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
             <Route path="/terms-and-conditions/" element={<TermsConditionsPage />} />
             <Route path="/terms-and-conditions" element={<TermsConditionsPage />} />
+            <Route path="/marketing-dashboard/" element={<MarketingDashboardPage />} />
+            <Route path="/marketing-dashboard" element={<MarketingDashboardPage />} />
 
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

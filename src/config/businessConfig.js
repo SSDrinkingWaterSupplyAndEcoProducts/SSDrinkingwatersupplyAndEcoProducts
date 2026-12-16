@@ -9,7 +9,7 @@
 export const businessConfig = {
   businessName: 'SS WATER SUPPLY & ECO PRODUCTS',
   shortName: 'SS Water Supply & Eco Products',
-  siteUrl: 'https://sswatersupplyecoproducts.example', // Replace with live domain before deployment
+  siteUrl: 'https://ss-water-and-eco.pages.dev',
   tagline: 'Local Drinking Water in Palani & Eco-Friendly Food-Service Packaging Across India',
 
   // Logo configuration:
